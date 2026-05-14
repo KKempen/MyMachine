@@ -3,8 +3,8 @@
 
     enum EventType {
         EV_Startup,
-        EV_Initialised,
-        EV_Synchronised,
+        EV_Initialise,
+        EV_Synchronise,
         EV_ButtonDown,
         EV_ButtonUp,
         // Voeg hier meer event types toe indien nodig
@@ -14,7 +14,7 @@
     struct Message {
         unsigned short id;
         unsigned long timestamp;
-        EventType lastEvent;
+        EventType event;
         char message[32];
     };
 
